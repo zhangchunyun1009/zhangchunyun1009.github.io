@@ -16,7 +16,7 @@ author_profile: true
   {% for category in site.publication_category  %}
     {% assign title_shown = false %}
     {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
+      {% if post.category != category[0] or post.pin_bottom %}
         {% continue %}
       {% endif %}
       {% assign pub_year = post.date | date: "%Y" | plus: 0 %}
@@ -29,7 +29,7 @@ author_profile: true
       {% endif %}
     {% endfor %}
     {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
+      {% if post.category != category[0] or post.pin_bottom %}
         {% continue %}
       {% endif %}
       {% assign pub_year = post.date | date: "%Y" | plus: 0 %}
@@ -42,7 +42,7 @@ author_profile: true
       {% endif %}
     {% endfor %}
     {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
+      {% if post.category != category[0] or post.pin_bottom %}
         {% continue %}
       {% endif %}
       {% assign pub_year = post.date | date: "%Y" | plus: 0 %}
@@ -59,6 +59,18 @@ author_profile: true
         {% endunless %}
         {% include archive-single.html %}
       {% endunless %}
+    {% endfor %}
+    {% for post in site.publications reversed %}
+      {% if post.category != category[0] %}
+        {% continue %}
+      {% endif %}
+      {% if post.pin_bottom %}
+        {% unless title_shown %}
+          <h2>{{ category[1].title }}</h2><hr />
+          {% assign title_shown = true %}
+        {% endunless %}
+        {% include archive-single.html %}
+      {% endif %}
     {% endfor %}
   {% endfor %}
 {% else %}
