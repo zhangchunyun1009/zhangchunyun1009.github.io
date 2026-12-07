@@ -26,3 +26,13 @@ Dr. Chunyun Zhang was born in 1986 in Liaocheng, China. She received her PhD deg
 * Member, Youth Professional Committee, Chinese Information Processing Society of China (中国中文信息学会青年工作委员会)
 * Corresponding Member, Machine Learning Committee, Chinese Association for Artificial Intelligence (中国人工智能学会机器学习专委会)
 * Council Member, Shandong Artificial Intelligence Society (山东省人工智能学会)
+
+**Honors and Awards:**
+
+* **2026**: National Grand Prize (Advisor), 2026 "Challenge Cup" China Youth Science and Technology Innovation "Open Call" Arena Competition ("挑战杯"2026年度中国青年科技创新"揭榜挂帅"擂台赛全国特等奖，指导教师)
+* First Prize, Shandong Artificial Intelligence Science and Technology Progress Award (山东省人工智能科技进步奖一等奖)
+* National Silver Award (Advisor), "Challenge Cup" China College Students' Entrepreneurship Competition ("挑战杯"中国大学生创业计划大赛国家级银奖，指导教师)
+* National Bronze Award (Advisor), China International "Internet+" College Students' Innovation and Entrepreneurship Competition (中国国际"互联网+"大学生创新创业大赛国家级铜奖，指导教师)
+* National First Prize (Advisor), China Robot and Artificial Intelligence Competition (中国机器人及人工智能大赛国家级一等奖，指导教师)
+* Outstanding Advisor, Shandong Provincial College Students' Entrepreneurship Competition (山东省大学生创业计划竞赛"优秀指导教师")
+* Advanced Individual in Teacher Ethics and Style, Shandong University of Finance and Economics (山东财经大学"师德师风先进个人")
