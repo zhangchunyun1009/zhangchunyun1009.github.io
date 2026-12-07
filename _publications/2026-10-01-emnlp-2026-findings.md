@@ -2,6 +2,7 @@
 title: "Distilling Multimodal Evolution with Adaptive Anchors for Cloud-Edge Collaborative MLLMs"
 collection: publications
 category: manuscripts
+author_rank: 1
 excerpt: '**Chunyun Zhang**, Qilong Song, Chaoran Cui, Shuai Gong, Fujun Yang, Wenna Wang, Peiguang Lin.'
 date: 2026-10-01
 venue: 'Findings of the Association for Computational Linguistics: EMNLP 2026'

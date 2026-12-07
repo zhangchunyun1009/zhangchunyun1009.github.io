@@ -2,6 +2,7 @@
 title: "Adversarial Source Generation for Source Free Domain Adaptation"
 collection: publications
 category: manuscripts
+author_rank: 3
 excerpt: 'Chaoran Cui, Fanan Meng, **Chunyun Zhang**, Ziyi Liu, Lei Zhu, Shuai Gong, Xue Lin.'
 date: 2024-01-17
 venue: 'IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)'

@@ -2,6 +2,7 @@
 title: "CoSKT: A Collaborative Self-Supervised Learning Method for Knowledge Tracing"
 collection: publications
 category: manuscripts
+author_rank: 1
 excerpt: '**Chunyun Zhang**, Hebo Ma, Chaoran Cui, Yumo Yao, Weiran Xu, Yunfeng Zhang, Yuling Ma.'
 date: 2024-05-09
 venue: 'IEEE Transactions on Learning Technologies'

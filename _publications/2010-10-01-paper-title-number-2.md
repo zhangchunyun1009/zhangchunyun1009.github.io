@@ -2,6 +2,7 @@
 title: "Pairwise Dual-level Alignment for Cross-prompt Automated Essay Scoring"
 collection: publications
 category: manuscripts
+author_rank: 1
 excerpt: '**Chunyun Zhang**, Jiqin Deng, Xiaolin Dong, Hongyan Zhao, Kailin Liu, Chaoran Cui.'
 date: 2025-03-15
 venue: 'Expert Systems with Applications'
